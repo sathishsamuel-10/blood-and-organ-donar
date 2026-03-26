@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home page</title>
+  <link rel="stylesheet" href="css/contactus.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Joti+One&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- header start -->
+
+  <nav class="navbar navbar-expand-lg" style=" background-color: #BE1010;">
+    <section class="container-fluid">
+      <a class="navbar-brand" href="#"><img src="images/logo.png" alt="logo" width="100"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <section class="collapse navbar-collapse " id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 ms-lg-0 ">
+          <li class="nav-item ">
+            <a href="index.html">Home</a>
+          </li>
+          <li class="nav-item ">
+            <a href="about us.html">About Us</a>
+          </li>
+          <li class="nav-item ">
+            <a href="lfb.html">Looking For Blood</a>
+          </li>
+          <li class="nav-item ">
+            <a href="donation.html">Organ Donation</a>
+          </li>
+          <li class="nav-item">
+            <a href="contactus.html">Contact Us</a>
+          </li>
+
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control" type="search" placeholder="Search" aria-label="Search" />
+          <a href="user.html" class="btn" type="submit"><i class='bx bxs-user fs-2' style='color:#ffffff'></i></a>
+        </form>
+      </section>
+    </section>
+  </nav>
+
+  <!-- header end -->
+
+  <!--container2 start  -->
+
+  <section class="container py-5">
+    <h2 class="mb-4">Locations</h2>
+
+    <section class="row g-3 align-items-center">
+
+      <!-- Search -->
+      <section class="col-lg-5">
+        <section class="search-box">
+          <input type="text" placeholder="New Zealand, Wellington Region, 87">
+          <section class="search-icon">
+            <i class="bi bi-geo-alt"></i>
+          </section>
+          <button class="btn-find">Find</button>
+        </section>
+      </section>
+
+      <!-- Filters -->
+      <section class="col-lg-3">
+        <section class="filter-box">
+          <span><i class='bx bx-filter-alt me-2 '></i> Show Filters</span>
+          <i class='bx bxs-right-arrow bx-rotate-90'></i>
+        </section>
+      </section>
+
+      <!-- List / Map Toggle -->
+      <section class="col-lg-3">
+        <section class="toggle-box">
+          <button class="btn">
+            List<i class='bx bx-list-ul ms-3 border'></i>
+          </button>
+          <button class="btn-active">
+            Map<i class='bx bxs-map'></i>
+          </button>
+        </section>
+      </section>
+
+    </section>
+  </section>  
+  <!-- container1 end -->
+
+  <!-- container2 start -->
+  <section class="container">
+    <section class="container2">
+      <section class="container-fluid py-4">
+        <section class="row">
+
+          <!-- LEFT SIDEBAR -->
+          <section class="col-lg-3">
+            <section class="sidebar">
+              <h5 class="mb-4">Summery</h5>
+
+              <section class="appointment-box">
+                <h6 class="fw-bold">Appointment</h6>
+                <hr>
+
+                <section class="appointment-step">
+                  <i class='bx bxs-map'></i></i> Location
+                </section>
+
+                <section class="appointment-step text-muted">
+                  <i class='bx bxs-calendar'></i> Date & Time
+                </section>
+
+                <section class="appointment-step text-muted">
+                  → Review your booking
+                </section>
+              </section>
+            </section>
+          </section>
+
+          <!-- RIGHT CONTENT -->
+          <section class="col-lg-9">
+
+            <!-- Top Button -->
+            <section class="d-flex justify-content-end mb-3">
+              <button class="top-btn">Shortest Distance</button>
+            </section>
+
+            <!-- CARD 1 -->
+            <section class="card-custom mb-4">
+              <section class="row g-3">
+
+                <!-- Map -->
+                <section class="col-md-4">
+                  <img src="images/map.png" class="map-img">
+                </section>
+
+                <!-- Content -->
+                <section class="col-md-8">
+                  <h5 class="fw-bold">WEL Mobile - Chennai</h5>
+                  <p>Queen Street Chapel, 541 Queen Street, Levin, Chennai</p>
+
+                  <section class="mb-3">
+                    <button class="btn btn-blood me-2">Blood</button>
+                    <button class="btn btn-organ">Organ</button>
+                  </section>
+
+                  <p class="fw-semibold">Next Available Dates</p>
+
+                  <section class="d-flex gap-2">
+                    <section class="date-box flex-grow-1">
+                      Wed, 25 May
+                      <i class="bi bi-caret-down-fill"></i>
+                    </section>
+                    <button class="btn btn-login">Login</button>
+                  </section>
+
+                </section>
+              </section>
+            </section>
+
+            <!-- CARD 2 -->
+            <section class="card-custom">
+              <section class="row g-3">
+
+                <section class="col-md-4">
+                  <img src="images/map.png" class="map-img">
+                </section>
+
+                <section class="col-md-8">
+                  <h5 class="fw-bold">WEL Mobile - Delhi</h5>
+                  <p>Queen Street Chapel, 541 Queen Street, Levin, Delhi</p>
+
+                  <section class="mb-3">
+                    <button class="btn btn-blood me-2">Blood</button>
+                    <button class="btn btn-organ">Organ</button>
+                  </section>
+
+                  <p class="fw-semibold">Next Available Dates</p>
+
+                  <section class="d-flex gap-2">
+                    <section class="date-box flex-grow-1">
+                      Sat, 29 May
+                      <i class="bi bi-caret-down-fill"></i>
+                    </section>
+                    <button class="btn btn-login">Login</button>
+                  </section>
+
+                </section>
+              </section>
+            </section>
+
+          </section>
+        </section>
+      </section>
+    </section>
+  </section>
+
+  <!-- footer -->
+  <footer class="footer">
+
+    <section class="footer-container">
+
+      <!-- Quick Links -->
+      <section>
+        <h2>Quick Links</h2>
+        <a href="index.html">Home</a>
+        <a href="about us.html">About</a>
+        <a href="lfb.html">Looking for Blood</a>
+        <a href="#">Blood Availability</a>
+        <a href="#">Blood Bank Directory</a>
+      </section>
+
+      <!-- Services -->
+      <section>
+        <h2>Services</h2>
+        <a href="#">Want to Donate Blood</a>
+        <a href="#">Blood Donation Camps</a>
+        <a href="#">Donor Login</a>
+        <a href="#">About Blood Donation</a>
+        <a href="#">Register VBD Camp</a>
+      </section>
+
+      <!-- Other Links -->
+      <section>
+        <h2>Other Links</h2>
+        <a href="#">Blood Bank Login</a>
+        <a href="#">Add your Blood Bank</a>
+      </section>
+
+      <!-- Contact Info -->
+      <section>
+        <h2>Contact Info</h2>
+
+        <section class="contact-item">
+          <i class='bx bxs-map'></i>
+          <p>8-2-686/DR/9, Banjara Hills, Hyderabad,<br>Telangana 500034</p>
+        </section>
+
+        <section class="contact-item">
+          <i class='bx bxs-phone' style='color:#ffffff'></i>
+          <p>+91-869-011-0011</p>
+        </section>
+
+        <section class="contact-item">
+          <i class='bx bxs-envelope' style='color:#ffffff'></i>
+          <p>bookingorgans@gmail.com</p>
+        </section>
+
+      </section>
+
+    </section>
+
+    <!-- Bottom Section -->
+
+    <section class="footer-bottom">
+
+      <p>© 2008-2025 Organs booking service. All Rights Reserved</p>
+
+      <section class="social-icons">
+        <i class='bx bxl-instagram-alt' style='color:#ffffff'></i>
+        <i class='bx bxl-twitter' style='color:#ffffff'></i>
+        <i class='bx bxl-facebook'></i>
+        <i class="fab fa-facebook-f"></i>
+      </section>
+
+    </section>
+
+  </footer>
+
+
+  <!--footer end  -->
+
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+
+</html>
